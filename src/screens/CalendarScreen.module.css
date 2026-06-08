@@ -1,0 +1,156 @@
+.container {
+  padding: 20px;
+  padding-bottom: 100px;
+}
+
+.searchRow {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.searchBar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #F5F7F9;
+  border-radius: 12px;
+  padding: 0 16px;
+  height: 48px;
+}
+
+.searchIcon {
+  color: #8E9299;
+  margin-right: 12px;
+}
+
+.searchInput {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+}
+
+.filterBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #F5F7F9;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1A1A1A;
+  cursor: pointer;
+  position: relative;
+}
+
+.filterBadge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  color: transparent;
+  font-size: 0;
+}
+
+.calendar {
+  margin-bottom: 32px;
+}
+
+.calendarHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.calNavBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #1A1A1A;
+}
+
+.calMonth {
+  font-size: 18px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.calYear {
+  font-size: 12px;
+  color: #8E9299;
+  font-weight: 400;
+}
+
+.calGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px 0;
+  text-align: center;
+}
+
+.calDayName {
+  font-size: 12px;
+  color: #8E9299;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.calDay, .calDayMuted, .calDayActive, .calDayHasEvent {
+  height: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  position: relative;
+}
+
+.calDayMuted {
+  color: #C7C7CC;
+}
+
+.calDayActive {
+  background: #1A2B28;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.calDayHasEvent {
+  font-weight: 500;
+}
+
+.dots {
+  display: flex;
+  gap: 2px;
+  justify-content: center;
+  position: absolute;
+  bottom: 4px;
+  width: 100%;
+}
+
+.dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+}
+
+.eventsList {
+  position: relative;
+  padding-left: 16px;
+}
+
+.eventsContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

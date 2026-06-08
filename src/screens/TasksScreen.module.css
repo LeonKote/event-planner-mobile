@@ -1,0 +1,182 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  background-color: #F3F4F6;
+  overflow: hidden;
+}
+
+.header {
+  padding: 16px 20px;
+  background: white;
+  margin-bottom: 1px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1A1A1A;
+  margin: 0;
+}
+
+.kanbanBoard {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+  padding: 20px;
+  padding-bottom: 100px;
+  flex: 1;
+}
+
+.kanbanColumn {
+  min-width: 280px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  background: #E5E7EB;
+  border-radius: 16px;
+  padding: 16px;
+  height: max-content;
+}
+
+.kanbanColumnHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.kanbanColumnTitleGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kanbanDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #8E9299;
+}
+
+.kanbanColumnTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin: 0;
+}
+
+.kanbanColumnCount {
+  font-size: 14px;
+  color: #8E9299;
+}
+
+.kanbanTasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.kanbanTask {
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.eventHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #F3F4F6;
+}
+
+.eventAvatar {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.eventAvatarPlaceholder {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  background-color: #EBF5FF;
+  color: #1A56DB;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.eventName {
+  font-size: 13px;
+  font-weight: 500;
+  color: #4B5563;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kanbanTaskPriority {
+  background: #EBF5FF;
+  color: #1A56DB;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  align-self: flex-start;
+  margin-bottom: 8px;
+}
+
+.kanbanTaskTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin: 0 0 8px 0;
+}
+
+.kanbanTaskDesc {
+  font-size: 13px;
+  color: #8E9299;
+  margin: 0 0 16px 0;
+  line-height: 1.4;
+}
+
+.kanbanTaskFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kanbanTaskAssignee {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kanbanAvatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.kanbanAssigneeName {
+  font-size: 13px;
+  color: #8E9299;
+}
+
+.kanbanTaskDate {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #8E9299;
+}

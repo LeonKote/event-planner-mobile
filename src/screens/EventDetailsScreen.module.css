@@ -1,0 +1,1174 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  background: transparent;
+  overflow: hidden;
+}
+
+.header {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: transparent;
+  flex-shrink: 0;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  overflow: hidden;
+}
+
+.contentArea {
+  flex: 1;
+  background: white;
+  border-radius: 24px 24px 0 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+  padding-right: env(safe-area-inset-right);
+}
+
+.contentArea::-webkit-scrollbar {
+  display: none;
+}
+
+.backBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: white;
+  display: flex;
+}
+
+.headerTitle {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.headerImage {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 250px;
+}
+
+.tabsContainer {
+  border-bottom: 1px solid #F0F0F0;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-radius: 24px 24px 0 0;
+  flex-shrink: 0;
+}
+
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  padding: 0 20px;
+  gap: 24px;
+  scrollbar-width: none;
+}
+
+.tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 16px 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #8E9299;
+  cursor: pointer;
+  white-space: nowrap;
+  position: relative;
+}
+
+.activeTab {
+  color: #1A1A1A;
+}
+
+.activeTab::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--accent);
+  border-radius: 2px 2px 0 0;
+}
+
+.content {
+  padding: 24px 20px;
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  color: #1A1A1A;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 16px 12px;
+  margin-bottom: 32px;
+  align-items: center;
+}
+
+.infoLabel {
+  color: #8E9299;
+  font-size: 15px;
+}
+
+.infoValue {
+  color: #1A1A1A;
+  font-size: 15px;
+}
+
+.typeTag {
+  background: #FFF0F0;
+  color: #FF4D4F;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.tagsList {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: #F5F7F9;
+  color: #5F6368;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.description {
+  font-size: 15px;
+  line-height: 24px;
+  color: #1A1A1A;
+  margin: 0 0 32px 0;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.addBtn {
+  background: none;
+  border: none;
+  color: #1A1A1A;
+  cursor: pointer;
+  padding: 4px;
+  display: flex;
+}
+
+.attendeesCount {
+  color: #8E9299;
+  font-size: 15px;
+}
+
+.participantsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 32px;
+}
+
+.participantCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #F9FAFB;
+  border-radius: 12px;
+}
+
+.participantInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.participantAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.participantName {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1A1A1A;
+}
+
+.roleTag {
+  background: #F3E8FF;
+  color: #7E22CE;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.statusTag {
+  background: #F3F4F6;
+  color: #4B5563;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.mediaTab {
+  display: flex;
+  flex-direction: column;
+  margin: -24px -20px; /* Negate content padding to allow full width grid */
+}
+
+.mediaHeader {
+  padding: 24px 20px 16px;
+}
+
+.mediaTitleRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.mediaTitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #1A1A1A;
+}
+
+.addMediaBtn {
+  background: none;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: #1A1A1A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mediaSubtitle {
+  font-size: 14px;
+  color: #8E9299;
+  margin: 0 0 16px 0;
+  line-height: 1.4;
+}
+
+.mediaFilters {
+  display: flex;
+  gap: 8px;
+}
+
+.mediaFilterBtn {
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  background: white;
+  border: 1px solid #E8EAED;
+  color: #5F6368;
+  cursor: pointer;
+}
+
+.mediaFilterActive {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.mediaGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  padding-bottom: 100px;
+}
+
+.mediaItem {
+  aspect-ratio: 1;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.mediaImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Docs Tab Styles */
+.docsTab {
+  display: flex;
+  flex-direction: column;
+}
+
+.docsHeader {
+  margin-bottom: 24px;
+}
+
+.searchRow {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.searchBar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background: #F5F7F9;
+  border-radius: 12px;
+  padding: 0 16px;
+  height: 48px;
+}
+
+.searchIcon {
+  color: #8E9299;
+  margin-right: 12px;
+}
+
+.searchInput {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 16px;
+  width: 100%;
+}
+
+.filterBtn {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: #F5F7F9;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1A1A1A;
+  cursor: pointer;
+}
+
+.docsList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.docItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+}
+
+.docName {
+  font-size: 15px;
+  color: #1A1A1A;
+}
+
+/* Document Icons */
+.docIconMiro {
+  width: 24px;
+  height: 24px;
+  background: #FFD02F;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.miroLines {
+  width: 12px;
+  height: 12px;
+  background: repeating-linear-gradient(
+    90deg,
+    #000,
+    #000 2px,
+    transparent 2px,
+    transparent 4px
+  );
+}
+
+.docIconWord {
+  width: 24px;
+  height: 24px;
+  background: #2B579A;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.docIconPowerpoint {
+  width: 24px;
+  height: 24px;
+  background: #D24726;
+  border-radius: 4px;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.docIconFigma {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 4px;
+  align-items: center;
+  justify-content: center;
+}
+
+.figmaDot1 { width: 6px; height: 6px; background: #F24E1E; border-radius: 3px 0 0 3px; }
+.figmaDot2 { width: 6px; height: 6px; background: #FF7262; border-radius: 3px; }
+.figmaDot3 { width: 6px; height: 6px; background: #A259FF; border-radius: 3px 0 0 3px; }
+.figmaDot4 { width: 6px; height: 6px; background: #1ABCFE; border-radius: 3px; }
+.figmaDot5 { width: 6px; height: 6px; background: #0ACF83; border-radius: 3px 0 3px 3px; }
+
+/* Notes Section */
+.notesSection {
+  margin-bottom: 100px; /* Space for bottom nav */
+}
+
+.notesGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.noteCard {
+  background: #F9FAFB;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.noteTime {
+  font-size: 12px;
+  color: #8E9299;
+}
+
+.noteText {
+  font-size: 15px;
+  color: #1A1A1A;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.modal {
+  background: white;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  padding: 0 0 24px 0;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.dragHandle {
+  width: 40px;
+  height: 4px;
+  background: #E5E5EA;
+  border-radius: 2px;
+  margin: 12px auto;
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.participantProfile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.modalAvatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.modalTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: #1A1A1A;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.modalContent {
+  padding: 0 20px;
+}
+
+.menuLabel {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin: 0 0 16px 0;
+}
+
+.rolesGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.roleOption {
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-size: 15px;
+  background: white;
+  border: 1px solid #E5E5EA;
+  color: #8E9299;
+  cursor: pointer;
+}
+
+.roleActive {
+  background: #A020F0;
+  color: white;
+  border-color: #A020F0;
+}
+
+.modalDivider {
+  height: 1px;
+  background: #F0F0F0;
+  margin: 24px 0;
+}
+
+.dangerBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 16px;
+  background: #FFF0F0;
+  color: #DC2626;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.dangerBtn:hover {
+  border-color: #FFCCCC;
+}
+
+.docUploadBtn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  font-size: 16px;
+  color: #1A1A1A;
+  justify-content: flex-start;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.linkInputContainer {
+  margin-bottom: 24px;
+}
+
+.linkInputWrapper {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  height: 56px;
+  overflow: hidden;
+}
+
+.linkIconWrapper {
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.linkInput {
+  flex: 1;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 16px;
+  height: 100%;
+}
+
+.addLinkBtn {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  border-left: 1px solid #E5E7EB;
+}
+
+.noteEditorFullscreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #0E2929;
+  z-index: 2000;
+  display: flex;
+  flex-direction: column;
+}
+
+.noteEditorHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  color: white;
+  min-height: 56px;
+}
+
+.noteEditorTitle {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.noteEditorContent {
+  flex: 1;
+  background-color: #FFFFFF;
+  border-radius: 24px 24px 0 0;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.noteEditorAreaWrapper {
+  background-color: #FAFAFA;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: 160px;
+}
+
+.noteEditorTextarea {
+  flex: 1;
+  background: transparent;
+  border: none;
+  resize: none;
+  outline: none;
+  font-size: 16px;
+  color: #1A1A1A;
+  font-family: inherit;
+}
+
+.noteEditorCharCount {
+  align-self: flex-start;
+  font-size: 12px;
+  color: #8E9299;
+  margin-top: 8px;
+}
+
+.noteEditorSaveBtn {
+  background-color: #E5E7EB;
+  color: #8E9299;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  width: 100%;
+  cursor: not-allowed;
+  margin-top: auto;
+  margin-bottom: 24px;
+}
+
+.noteEditorSaveBtnActive {
+  background-color: #00D186;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  width: 100%;
+  cursor: pointer;
+  margin-top: auto;
+  margin-bottom: 24px;
+}
+
+.noteEditorDeleteBtn {
+  background-color: #FDF2F2;
+  color: #E02424;
+  border: 1px solid #FDF2F2;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+  width: 100%;
+  cursor: pointer;
+  margin-top: auto;
+  margin-bottom: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.kanbanTab {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  margin: -24px -20px;
+}
+
+.kanbanHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 24px 20px 16px;
+}
+
+.kanbanAddBtn {
+  width: 44px;
+  height: 44px;
+  background-color: #00D186;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border: none;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.kanbanBoard {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+  padding: 0 20px 20px 20px;
+  flex: 1;
+}
+
+.kanbanColumn {
+  min-width: 280px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  background: #F9FAFB;
+  border-radius: 16px;
+  padding: 16px;
+  height: max-content;
+}
+
+.kanbanColumnHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.kanbanColumnTitleGroup {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kanbanDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #8E9299;
+}
+
+.kanbanColumnTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin: 0;
+}
+
+.kanbanColumnCount {
+  font-size: 14px;
+  color: #8E9299;
+}
+
+.kanbanColMenuBtn {
+  background: transparent;
+  border: none;
+  color: #8E9299;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+}
+
+.kanbanTasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.kanbanTask {
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.kanbanTaskPriority {
+  background: #EBF5FF;
+  color: #1A56DB;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  align-self: flex-start;
+  margin-bottom: 8px;
+}
+
+.kanbanTaskTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1A1A1A;
+  margin: 0 0 8px 0;
+}
+
+.kanbanTaskDesc {
+  font-size: 13px;
+  color: #8E9299;
+  margin: 0 0 16px 0;
+  line-height: 1.4;
+}
+
+.kanbanTaskFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kanbanTaskAssignee {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.kanbanAvatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.kanbanAssigneeName {
+  font-size: 13px;
+  color: #8E9299;
+}
+
+.kanbanTaskDate {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #8E9299;
+}
+
+.kanbanDateIcon {
+  width: 14px;
+  height: 14px;
+  border: 1px solid #8E9299;
+  border-radius: 3px;
+}
+
+.chatTab {
+  display: flex;
+  flex-direction: column;
+  height: calc(100vh - 150px);
+  margin: -24px -20px;
+  background: #F9FAFB;
+}
+
+.chatMessagesArea {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.chatInputContainer {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  border-top: 1px solid #E5E7EB;
+}
+
+.chatFilesPreview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 12px 20px 0 20px;
+}
+
+.chatFileBadge {
+  display: inline-flex;
+  align-items: center;
+  background: #F3F4F6;
+  border-radius: 12px;
+  padding: 4px 12px;
+  gap: 8px;
+  font-size: 12px;
+  color: #1A1A1A;
+}
+
+.chatFileBadge button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  color: #8E9299;
+}
+
+.chatFileName {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chatInputArea {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  gap: 12px;
+}
+
+.chatAttachBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.chatInput {
+  flex: 1;
+  background: #F5F7F9;
+  border: none;
+  border-radius: 20px;
+  padding: 12px 16px;
+  outline: none;
+  font-size: 15px;
+}
+
+.chatSendBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.myMessageWrapper {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+.myMessage {
+  max-width: 80%;
+  background: #0D2A28;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 16px 16px 0 16px;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.otherMessageWrapper {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+}
+
+.otherMessage {
+  max-width: 80%;
+  background: white;
+  padding: 12px 16px;
+  border-radius: 16px 16px 16px 0;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.messageText {
+  font-size: 15px;
+  color: white;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.messageTime {
+  align-self: flex-end;
+  font-size: 11px;
+  color: rgba(255,255,255,0.6);
+}
+
+.otherMessageSender {
+  font-size: 12px;
+  color: #8E9299;
+  margin-bottom: 2px;
+}
+
+.messageTextSecondary {
+  font-size: 15px;
+  color: #1A1A1A;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.messageTimeSecondary {
+  align-self: flex-end;
+  font-size: 11px;
+  color: #8E9299;
+}
+
+.messageAttachments {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.attachmentLink {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: white;
+  text-decoration: underline;
+  word-break: break-all;
+}
+
+.attachmentLinkSecondary {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #1976D2;
+  text-decoration: underline;
+  word-break: break-all;
+}
+

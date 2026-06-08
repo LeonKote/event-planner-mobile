@@ -1,0 +1,643 @@
+.container {
+  flex: 1;
+  min-height: 0;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  color: white;
+  min-height: 72px;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.formContainer {
+  flex: 1;
+  background-color: #FFFFFF;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  padding: 24px 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.coverUpload {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.uploadPlaceholder {
+  height: 120px;
+  background-color: #F8F9FA;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+  background-image: radial-gradient(#E5E7EB 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.uploadBtn {
+  background-color: white;
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: 1px solid #E5E7EB;
+  font-size: 14px;
+  font-weight: 500;
+  color: #111827;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+}
+
+.coverWrapper {
+  position: relative;
+  height: 213px; /* approximate from 544x213 ratio if constrained by width, but 213px might be too tall on mobile, 120-150px is safer. */
+  height: 160px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.coverPreview {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.deleteCover {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.helperText {
+  font-size: 12px;
+  color: #6B7280;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.required {
+  color: #DC2626;
+}
+
+.input {
+  background-color: #F9FAFB;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 15px;
+  color: #111827;
+  outline: none;
+}
+
+.input::placeholder {
+  color: #9CA3AF;
+}
+
+.row {
+  display: flex;
+  gap: 8px;
+}
+
+.switchRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  font-size: 15px;
+  color: #111827;
+}
+
+.switch {
+  width: 44px;
+  height: 24px;
+  background-color: #E5E7EB;
+  border-radius: 12px;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.switchOn {
+  background-color: #003126; /* Using dark green as active switch color */
+}
+
+.switchHandle {
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 10px;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.2s;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.switchOn .switchHandle {
+  transform: translateX(20px);
+}
+
+.segmentedControl {
+  display: flex;
+  gap: 8px;
+}
+
+.segment {
+  flex: 1;
+  padding: 8px 0;
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 14px;
+  color: #6B7280;
+  cursor: pointer;
+}
+
+.segmentActive {
+  background-color: #111827;
+  color: white;
+  border-color: #111827;
+}
+
+.inputWithIcon {
+  display: flex;
+  align-items: center;
+  background-color: #F9FAFB;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-top: 8px;
+}
+
+.noOutline {
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 15px;
+  color: #111827;
+}
+
+.noOutline::placeholder {
+  color: #9CA3AF;
+}
+
+.addBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: #111827;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 8px 0;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.chipsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 8px;
+}
+
+.chipsRow::-webkit-scrollbar {
+  display: none;
+}
+
+.chip {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 1px solid #E5E7EB;
+  background: white;
+  font-size: 14px;
+  color: #6B7280;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.chipActive {
+  background-color: #E24A25; /* Example specific color from mock, can use dynamic later */
+  color: white;
+  border-color: #E24A25;
+}
+
+.navRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+}
+
+.navTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.navRight {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.badge {
+  background-color: #10B981;
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #E5E7EB;
+}
+
+.descriptionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.charCount {
+  font-size: 12px;
+  color: #6B7280;
+}
+
+.textarea {
+  background-color: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 15px;
+  color: #111827;
+  outline: none;
+  height: 120px;
+  resize: none;
+  font-family: inherit;
+}
+
+.textarea::placeholder {
+  color: #9CA3AF;
+}
+
+.publishBtn {
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+  cursor: pointer;
+}
+
+.datePickerPopup {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 8px;
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  border: 1px solid #F0F0F0;
+  z-index: 10;
+}
+
+.datePickerHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.datePickerMonthText {
+  font-weight: 600;
+  font-size: 15px;
+  text-transform: capitalize;
+  color: #111827;
+}
+
+.datePickerGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+  text-align: center;
+}
+
+.datePickerDayName {
+  font-size: 13px;
+  color: #8E9299;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.datePickerDay {
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #111827;
+}
+
+.datePickerDay:hover {
+  background: #F5F7F9;
+}
+
+.datePickerDaySelected {
+  background: #003126;
+  color: white;
+}
+
+.datePickerDaySelected:hover {
+  background: #003126;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 101;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.modal {
+  background: white;
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+.dragHandle {
+  width: 40px;
+  height: 4px;
+  background: #E5E5EA;
+  border-radius: 2px;
+  margin: 12px auto;
+}
+
+/* Sub-screen overrides since it's now using modal */
+.subScreen {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #FFFFFF;
+  z-index: 101;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #E5E7EB;
+}
+
+.subTitle {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: #111827;
+}
+
+.subContent {
+  flex: 1;
+  padding: 16px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.addInput {
+  background-color: #F9FAFB;
+  border-radius: 8px;
+  padding: 12px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.searchBar {
+  background-color: #F9FAFB;
+  border-radius: 8px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.listItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #F3F4F6;
+  cursor: pointer;
+}
+
+.itemLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #111827;
+}
+
+.checkboxContainer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: #F5F7F9;
+  border: 1px solid #E5E5EA;
+}
+
+.checkbox.checked {
+  background: #00D18B; /* Or var(--accent) if available */
+  border-color: #00D18B;
+  position: relative;
+}
+
+.checkbox.checked::after {
+  content: '';
+  position: absolute;
+  left: 8px;
+  top: 4px;
+  width: 6px;
+  height: 12px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.orgInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  color: #111827;
+}
+
+.orgAvatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+/* Previews in main screen */
+.participantsPreview {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: -8px;
+}
+
+.participantRowPreview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #F9FAFB;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+.participantAvatarPreviewWrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.participantAvatarPreview {
+  width: 32px;
+  height: 32px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.participantRoleTag {
+  background-color: #F3F4F6;
+  color: #4B5563;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.tagsPreview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: -8px;
+}
+
+.tagPreviewChip {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #F3F4F6;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 13px;
+  color: #4B5563;
+}
+
+.tagRemoveBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}

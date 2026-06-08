@@ -1,0 +1,90 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  background-color: #F3F4F6;
+  overflow: hidden;
+}
+
+.searchRow {
+  display: flex;
+  gap: 12px;
+  padding: 16px 20px;
+  background: white;
+  border-radius: 20px 20px 0 0;
+  margin-bottom: 2px;
+}
+
+.searchBar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #F3F4F6;
+  border-radius: 12px;
+  padding: 0 16px;
+  height: 44px;
+}
+
+.searchIcon {
+  color: #8E9299;
+}
+
+.searchInput {
+  border: none;
+  background: transparent;
+  flex: 1;
+  font-size: 15px;
+  color: #1A1A1A;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: #8E9299;
+}
+
+.filterBtn {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  color: #1A1A1A;
+  position: relative;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.filterBadge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: #00D186;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  width: 20px;
+  height: 20px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eventsList {
+  flex: 1;
+  overflow-y: auto;
+  background: white;
+  padding: 16px 20px;
+}
+
+.eventsContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 40px;
+}
